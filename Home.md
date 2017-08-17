@@ -117,7 +117,7 @@ In the arguments section of the function declaration, any symbols can be used, b
 |   [`!`][ap]   | `a` | `NOT a` | Logical NOT |
 |   [`#`][aq]   | Nothing | Nothing | Sort the stack |
 |   [`;`][ar]   | `a` | `2*a` | Double a number |
-|   [`|`][as]   | `a` | `|a|` | Absolute value |
+|   [`\|`][as]   | `a` | `\|a\|` | Absolute value |
 |   [`<`][at]   | `a, b` | `a<b` | Is `a` less than `b`? |
 |   [`>`][au]   | `a, b` | `a>b` | Is `a` greater than `b`? |
 |   [`?`][av]   | `a` | `bool(a)` | Boolean True or False |
