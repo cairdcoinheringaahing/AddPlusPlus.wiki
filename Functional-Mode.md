@@ -24,7 +24,7 @@ In the arguments section of the function declaration, any symbols can be used, b
 - [`*`][ag]: If this is included in the argument section, the value returned is the complete stack
 - [`^`][ah]: If this is included in the argument section, the value returned is a string concatenation of the stack. All floats and integers are converted into ASCII characters, and added (see example)
 - [`?`][ai]: Makes the number of arguments optional
-- [`:`][bg]:
+- [`:`][di]: Implicitly output the result of the function
 
 ### Commands
 
@@ -211,3 +211,4 @@ as this -1 is implicit. The returned value from the function is automatically st
 [df]: https://tio.run/##S0xJKSj4/99FJ03HwcFBJ4NLJc3O0M7Izvj/fwA
 [dg]: https://tio.run/##S0xJKSj4/99FJ03HQScog0slzc7Q4P9/AA
 [dh]: https://tio.run/##S0xJKSj4/99FJ03HwUGnKINLJc3O0MDO4P9/AA
+[di]: https://tio.run/##S0xJKSj4/99FJ03HwUrHgUslzc7QwM7w/38A
