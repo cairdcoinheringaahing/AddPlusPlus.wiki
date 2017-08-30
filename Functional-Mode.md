@@ -85,7 +85,7 @@ In the arguments section of the function declaration, any symbols can be used, b
 |   [`B%`][ch]   | Nothing | Nothing | Reduce each element in the stack by modulus |
 |   [`B/`][ci]   | Nothing | Nothing | Reduce each element in the stack by integer division |
 |   [`B&`][cj]   | Nothing | Nothing | Reduce each element in the stack by bitwise and |
-|   [`B|`][ck]   | Nothing | Nothing | Reduce each element in the stack by bitwise or |
+|   [`B\|`][ck]   | Nothing | Nothing | Reduce each element in the stack by bitwise or |
 |   [`B^`][cl]   | Nothing | Nothing | Reduce each element in the stack by bitwise xor |
 |   [`B~`][cm]   | Nothing | Nothing | Map bitwise not over each element in the stack |
 |   [`BM`][cn]   | Nothing | Nothing | Max `max` over each element in the stack |
@@ -103,7 +103,7 @@ In the arguments section of the function declaration, any symbols can be used, b
 |   [`b%`][cz]   | `a` | `reduce(a, mod)` | Reduce `a` by modulus |
 |   [`b/`][da]   | `a` | `reduce(a, intdiv)` | Reduce `a` by integer division |
 |   [`b&`][db]   | `a` | `reduce(a, and)` | Reduce `a` by and |
-|   [`b|`][dc]   | `a` | `reduce(a, or)` | Reduce `a` by or |
+|   [`b\|`][dc]   | `a` | `reduce(a, or)` | Reduce `a` by or |
 |   [`b^`][dd]   | `a` | `reduce(a, xor)` | Reduce `a` by xor |
 |   [`b~`][de]   | `a` | `map(a, bitflip)` | Map bitflip over `a` |
 
