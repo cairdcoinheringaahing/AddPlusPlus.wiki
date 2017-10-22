@@ -64,7 +64,7 @@ In the arguments section of the function declaration, any symbols can be used, b
 |   [`C`][bo]   | `a` | `chr(a)` | Convert `a` to Unicode character |
 |   [`Q`][bp]   | `a` | Nothing | If `a` is true, return (terminate the function) |
 |   [`$`][bq]   | `a, b` | `b, a` | Swap the top two elements of the stack |
-|   [`o`][br]   | `a, b` | `a || b` | Tests whether `a` or `b` are true |
+|   [`o`][br]   | `a, b` | `a \|\| b` | Tests whether `a` or `b` are true |
 |   [`M`][bs]   | Nothing | `max(stack)` | Retrieves the maximum value on the stack |
 |   [`m`][bt]   | Nothing | `min(stack)` | Retrieves the minimum value on the stack |
 |   [`n`][bu]   | Nothing | The stack, joined with newlines | Clears the stack, then pushes a string representation of the stack, with items joined by newlines |
@@ -72,7 +72,7 @@ In the arguments section of the function declaration, any symbols can be used, b
 |   [`r`][dh]   | `a, b` | `[a, b)` | Pushes a range from `a` to `b` |
 |   [`Bx`][bv]   | `a, b` | `a ^ b` | Pushes bitwise xor |
 |   [`Ba`][bw]   | `a, b` | `a & b` | Pushes bitwise and |
-|   [`Bo`][bx]   | `a, b` | `a | b` | Pushes bitwise or |
+|   [`Bo`][bx]   | `a, b` | `a \| b` | Pushes bitwise or |
 |   [`Bf`][by]   | `a` | `~a` | Pushes bitwise not |
 |   [`BB`][bz]   | `a` | `bin(a)` | Pushes the binary representation of a |
 |   [`Bb`][ca]   | Nothing | Nothing | Converts all items in the stack to their binary representation |
