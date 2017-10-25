@@ -75,7 +75,7 @@ In the arguments section of the function declaration, any symbols can be used, b
 |   [`Bo`][bx]   | `a, b` | `a \| b` | Pushes bitwise or |
 |   [`Bf`][by]   | `a` | `~a` | Pushes bitwise not |
 |   [`BB`][bz]   | `a` | `bin(a)` | Pushes the binary representation of a |
-|   [`Bb`][ca]   | Nothing | Nothing | Converts all items in the stack to their binary representation |
+|   [`Bb`][dp]   | `a, b` | `int(a, b)` | Base conversion |
 |   [`Bc`][cb]   | The stack | The columns of the stack | Pushes the columns of the stack |
 |   [`B+`][cc]   | Nothing | Nothing | Reduce each element in the stack by addition |
 |   [`B*`][cd]   | Nothing | Nothing | Reduce each element in the stack by multiplication |
@@ -87,11 +87,15 @@ In the arguments section of the function declaration, any symbols can be used, b
 |   [`B&`][cj]   | Nothing | Nothing | Reduce each element in the stack by bitwise and |
 |   [`B\|`][ck]   | Nothing | Nothing | Reduce each element in the stack by bitwise or |
 |   [`B^`][cl]   | Nothing | Nothing | Reduce each element in the stack by bitwise xor |
+|   [`B=`][dj]   | Nothing | Nothing | Reduce each element in the stack by equality |
+|   [`B!`][dk]   | Nothing | Nothing | Map logical not over each element in the stack |
 |   [`B~`][cm]   | Nothing | Nothing | Map bitwise not over each element in the stack |
 |   [`BM`][cn]   | Nothing | Nothing | Max `max` over each element in the stack |
 |   [`Bm`][co]   | Nothing | Nothing | Max `min` over each element in the stack |
 |   [`B]`][cp]   | Nothing | Nothing | Wrap the stack in a list |
-|   [`BC`][cq]   | `a, b` | `int(a, b)` | Convert `a` to base `b` |
+|   [`BC`][cq]   | `a, b` | `int(concat(a), b)` | Convert a concatenated `a` to base `b` |
+|   [`BR`][dl]   | `a` | `reverse(a)` | Push the reversed version of `a` |
+|   [`BF`][dm]   | Nothing | Nothing | Flatten the stack |
 |   [`bM`][cr]   | `a` | `max(a)` | Push the maximum value of `a` |
 |   [`bm`][cs]   | `a` | `min(a)` | Push the minimum value of `a` |
 |   [`b]`][ct]   | `a` | `[a]` | Wrap `a` in a list |
@@ -105,7 +109,12 @@ In the arguments section of the function declaration, any symbols can be used, b
 |   [`b&`][db]   | `a` | `reduce(a, and)` | Reduce `a` by and |
 |   [`b\|`][dc]   | `a` | `reduce(a, or)` | Reduce `a` by or |
 |   [`b^`][dd]   | `a` | `reduce(a, xor)` | Reduce `a` by xor |
+|   [`b=`][dn]   | `a` | `reduce(a, eq)` | Reduce `a` by equality |
+|   [`b!`][do]   | `a` | `map(a, not)` | Map logical not over `a` |
 |   [`b~`][de]   | `a` | `map(a, bitflip)` | Map bitflip over `a` |
+|   [`bB`][ca]   | Nothing | Nothing | Convert each element to binary |
+|   [`bU`][dq]   | `a` | `*a` | Unpack `a` |
+|   [`bF`][dr]   | `a` | `flatten(a)` | Flatten `a` |
 
 ## Calling functions
 
@@ -212,3 +221,12 @@ as this -1 is implicit. The returned value from the function is automatically st
 [dg]: https://tio.run/##S0xJKSj4/99FJ03HQScog0slzc7Q4P9/AA
 [dh]: https://tio.run/##S0xJKSj4/99FJ03HwUGnKINLJc3O0MDO4P9/AA
 [di]: https://tio.run/##S0xJKSj4/99FJ03HwUrHgUslzc7QwM7w/38A
+[dj]: 
+[dk]: 
+[dl]: 
+[dm]: 
+[dn]: 
+[do]: 
+[dp]: 
+[dq]: 
+[dr]: 
