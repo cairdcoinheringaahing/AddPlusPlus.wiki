@@ -221,12 +221,12 @@ as this -1 is implicit. The returned value from the function is automatically st
 [dg]: https://tio.run/##S0xJKSj4/99FJ03HQScog0slzc7Q4P9/AA
 [dh]: https://tio.run/##S0xJKSj4/99FJ03HwUGnKINLJc3O0MDO4P9/AA
 [di]: https://tio.run/##S0xJKSj4/99FJ03HwUrHgUslzc7QwM7w/38A
-[dj]: 
-[dk]: 
-[dl]: 
-[dm]: 
-[dn]: 
-[do]: 
-[dp]: 
-[dq]: 
-[dr]: 
+[dj]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKTbFyfb////GIAgA
+[dk]: https://tio.run/##S0xJKSj4/99FJ03HXkvHSfH////GIAgA
+[dl]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKTbDKej///@G/43@GwMA
+[dm]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKTbDye3///@G/43@GwMA
+[dn]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKTYjyfb///@G/43@GwMA
+[do]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKTYjSfH///@G/43@GwMA
+[dp]: https://tio.run/##S0xJKSj4/99FJ03HQUtHydDA0EDJKen///9GAA
+[dq]: https://tio.run/##S0xJKSj4/99FJ01HS0fJ0MDQQCkp9P9/AA
+[dr]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKTYxye3///@m/83@mwMA
