@@ -115,6 +115,16 @@ In the arguments section of the function declaration, any symbols can be used, b
 |   [`bB`][ca]   | Nothing | Nothing | Convert each element to binary |
 |   [`bU`][dq]   | `a` | `*a` | Unpack `a` |
 |   [`bF`][dr]   | `a` | `flatten(a)` | Flatten `a` |
+|   [`E#`][ds]   | Nothing | Nothing | Sort every value |
+|   [`E@`][dt]   | Nothing | Nothing | Reverse every value |
+|   [`ER`][du]   | Nothing | Nothing | Generate a range for every value |
+|   [`EC`][dv]   | Nothing | Nothing | Collect; raise elements of depth 1 to depth 2 |
+|   [`ED`][dw]   | Nothing | Nothing | Convert each to digits |
+|   [`Ed`][dx]   | Nothing | Nothing | Convert each from digits |
+|   [`EP`][dy]   | Nothing | Nothing | Dequeue each element |
+|   [`Ep`][dz]   | Nothing | Nothing | Pop from each element |
+|   [`EL`][ea]   | Nothing | Nothing | Get the length of each element |
+|   [`Es`][eb]   | Nothing | Nothing | Get the sum of each element |
 
 ## Calling functions
 
@@ -230,3 +240,13 @@ as this -1 is implicit. The returned value from the function is automatically st
 [dp]: https://tio.run/##S0xJKSj4/99FJ03HQUtHydDA0EDJKen///9GAA
 [dq]: https://tio.run/##S0xJKSj4/99FJ01HS0fJ0MDQQCkp9P9/AA
 [dr]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKTYxye3///@m/83@mwMA
+[ds]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKTbFVfn////m/83@mwIA
+[dt]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKTbF1eH////m/83@mwIA
+[du]: https://tio.run/##S0xJKSj4/99FJ03HXkvHNej////m/83@mwIA
+[dv]: https://tio.run/##S0xJKSj4/99FJ03HXksnMcPV@f///@b/zf6bAgA
+[dw]: https://tio.run/##S0xJKSj4/99FJ03HXkvH1eX////m/83@mwIA
+[dx]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKTbDNeX////m/83@mwIA
+[dy]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKTbDNeD////m/83@mwIA
+[dz]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKTbDFcj7b/7f7L8pAA
+[ea]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKdbV5////@b/zf6bAgA
+[eb]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKda1@P///@b/zf6bAgA
