@@ -90,8 +90,8 @@ In the arguments section of the function declaration, any symbols can be used, b
 |   [`B=`][dj]   | Nothing | Nothing | Reduce each element in the stack by equality |
 |   [`B!`][dk]   | Nothing | Nothing | Map logical not over each element in the stack |
 |   [`B~`][cm]   | Nothing | Nothing | Map bitwise not over each element in the stack |
-|   [`BM`][cn]   | Nothing | Nothing | Max `max` over each element in the stack |
-|   [`Bm`][co]   | Nothing | Nothing | Max `min` over each element in the stack |
+|   [`BM`][cn]   | Nothing | Nothing | Map `max` over each element in the stack |
+|   [`Bm`][co]   | Nothing | Nothing | Map `min` over each element in the stack |
 |   [`B]`][cp]   | Nothing | Nothing | Wrap the stack in a list |
 |   [`BC`][cq]   | `a, b` | `int(concat(a), b)` | Convert a concatenated `a` to base `b` |
 |   [`BR`][dl]   | `a` | `reverse(a)` | Push the reversed version of `a` |
