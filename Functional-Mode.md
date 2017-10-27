@@ -25,6 +25,7 @@ In the arguments section of the function declaration, any symbols can be used, b
 - [`^`][ah]: If this is included in the argument section, the value returned is a string concatenation of the stack. All floats and integers are converted into ASCII characters, and added (see example)
 - [`?`][ai]: Makes the number of arguments optional
 - [`:`][di]: Implicitly output the result of the function
+- [`!`][ec]: Push the arguments as list, rather than individually
 
 ### Commands
 
@@ -144,6 +145,31 @@ to subtract 1 from the input. Some ways of writing this could be
 
 as this -1 is implicit. The returned value from the function is automatically stored in `x`.
 
+Functions can be called with a variety of different arguments. Lets use
+
+    D,f,@,h
+
+as an example for the following arguments:
+
+- Integers: [`$f>5`][ed]
+- Floats: [`$f>1.5`][ee]
+- Input: [`$f>?`][ef]
+- Pop from the second stack: [`$f>G`][eg]
+- Retrieve from second stack: [`$f>g`][eh]
+- The `x` accumulator: [`$f>x`][ei]
+- The `y` accumulator: [`$f>y`][ej]
+- The second stack: [`$f>_`][ek]
+
+However, if you want to call a function with the inputs as arguments, you don't need to explicitly call it, the interpreter does it for you. That means, that these two code snippets are functionally identical
+
+    D,f,@@@,++
+    $f>?>?>?
+    O
+
+and 
+
+    D,f,@@@,++
+
 [aa]: https://tio.run/##S0xJKSj4/99FJ03HwUFH@////4YGAA
 [ab]: https://tio.run/##S0xJKSj4/99FJ600L7kkMz9Px8FBR/v/fwA
 [ac]: https://tio.run/##S0xJKSj4/99FpyQjs1gBiIoLEpNTi3UcHHS0//8HAA
@@ -250,3 +276,12 @@ as this -1 is implicit. The returned value from the function is automatically st
 [dz]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKTbDFcj7b/7f7L8pAA
 [ea]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKdbV5////@b/zf6bAgA
 [eb]: https://tio.run/##S0xJKSj4/99FJ03HXkvHKda1@P///@b/zf6bAgA
+[ec]: https://tio.run/##S0xJKSj4/99FJ03HwUFRS@f///@m/80B
+[ed]: https://tio.run/##S0xJKSj4/99FJ03HQSeDSyXNzvT/fwA
+[ee]: https://tio.run/##S0xJKSj4/99FJ03HQSeDSyXNzlDP9P9/AA
+[ef]: https://tio.run/##S0xJKSj4/99FJ03HQSeDSyXNzv7///@mAA
+[eg]: https://tio.run/##S0xJKSj4/99FJ03HQSeDK55LJc3OHUz8///fFAA
+[eh]: https://tio.run/##S0xJKSj4/99FJ03HQSeDK55LJc0uHUz8///fFAA
+[ei]: https://tio.run/##S0xJKSj4/99FJ03HQSeDq8LK0IBLJc2u4v9/AA
+[ej]: https://tio.run/##S0xJKSj4/99FJ03HQSeDq9LK0IBLJc2u8v9/AA
+[ek]: https://tio.run/##S0xJKSj4/99FJ03HXieDK55LJc0u/v///8b/TQE
