@@ -30,6 +30,8 @@ Implicit commands are commands that don't have an argument following them e.g. `
 |   [`}`][N]   | Swap the values of `x` and `y` | N/A |
 |   [`R`][O]   | Generate a random integer between 0 and `x` | N/A |
 |   [`G`][P]   | Set the accumulator to the last value on the second stack | N/A |
+|   [`K`][n]   | Set the global register to `x` | N/A |
+|   [`U`][o]   | Retrieve the global register | N/A |
 
 ### Explicit
 
@@ -119,3 +121,5 @@ which assigns `x` to 20, and `y` to 10
 [k]: https://tio.run/##S0xJKSj4/1/byIDLVcf//38A
 [l]: https://tio.run/##S0xJKSj4/1/bnstTx/////@GAA
 [m]: https://tio.run/##S0xJKSj4/7/Cyp7L/////4YGAA
+[n]: https://tio.run/##S0xJKSj4/99FJzcxM0/HwUHLSsfJm6vCytCAy5tLBSRoZ29n////f8P/RgA
+[o]: https://tio.run/##S0xJKSj4/99FJzcxM0/HQccpm0sFxLSz5/LnCuXy////v6EBAA
