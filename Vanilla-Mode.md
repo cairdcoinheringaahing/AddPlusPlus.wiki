@@ -24,7 +24,7 @@ Implicit commands are commands that don't have an argument following them e.g. `
 |   [`O`][ah]   | Output `x` | 20 |
 |   [`H`][ai]   | Print the ASCII char of `x`, or the output string, without a newline | `` |
 |   [`S`][aj]   | Compute the square root | 4.47 |
-|   [`Q`][ak]   | Print the source code | N/A |
+|   [`Q`][ak]   | Print the source code. Removed in v1.6 and later | N/A |
 |   [`_`][al]   | Store the inputs in the second stack | N/A |
 |   [`V`][am]   | Store `x` in the second stack | N/A |
 |   [`}`][an]   | Swap the values of `x` and `y` | N/A |
@@ -92,7 +92,7 @@ which assigns `x` to 20, and `y` to 10
 [ah]: https://tio.run/##S0xJKSj4X2FlZPDf//9/AA
 [ai]: https://tio.run/##S0xJKSj4X2FlZPDf4/9/AA
 [aj]: https://tio.run/##S0xJKSj4X2FlZPA/@L//fwA
-[ak]: https://tio.run/##S0xJKSj4/z@QK/D/fwA
+[ak]: https://tio.run/##S0xJKSj4/z@QK/D//3/5BSWZ@XnF/3V1y1KLioFMW0M9UwA
 [al]: https://tio.run/##S0xJKSj4/z@eS9udy/////@GBgA
 [am]: https://tio.run/##S0xJKSj4/1/b0IArjEvbncv//38A
 [an]: https://tio.run/##S0xJKSj4/7/CytCAq9LKyICrlssfhP//BwA
