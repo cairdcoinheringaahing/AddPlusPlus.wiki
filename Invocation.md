@@ -29,7 +29,7 @@ Behavior of the script can be modified with a variety of command line flags, alm
 
 If none of these flags are provided, and the invocation is simply
 
-    python3 add++.py
+    $ python3 add++.py
     
 then a REPL environment is run. Press Ctrl-C to exit the REPL.
 
@@ -57,17 +57,17 @@ There are two flags which you can use to specify certain information conveyed in
 
 The `--version` flag specifies the version to be used. Valid versions can be found with the `--version-help` flag. An example invocation could be
 
-    python3 add++.py --file --utf --version=0.5 <file>
+    $ python3 add++.py --file --utf --version=0.5 <file>
     
 The `--specify` flag is always used in conjunction with the `--implicit` flag. As the `-i` flag will run a random function, if your script has more than one function and a specific function is required to be run, the `--specify` flag allows you to identify which function you wish to run
 
-    python3 add++.py --file --implicit --specify=main <file>
+    $ python3 add++.py --file --implicit --specify=main <file>
     
 ## Try It Online!
 
 GitHub user [Dennis Mitchell](https://github.com/DennisMitchell) has been kind enough to provide [Try it Online!](https://tio.run), an online testing environment for a multitude of languages, including Add++. By default, the provided code uses the invocation
 
-    python3 add++.py -f -u <code>
+    $ python3 add++.py -f -u <code>
     
 But, additional flags may be added. Due to the fact that `-f`, `-c` and `-r` cannot be used together, a REPL environment is unable to be set up on the online environment.
 
@@ -75,11 +75,11 @@ But, additional flags may be added. Due to the fact that `-f`, `-c` and `-r` can
 
 REPL, or Real-Evaluate-Print Loop, is an environment where code is entered line by line and evaluated with the respective inputs. Here, the Add++ REPL can be invokes in one of two ways:
 
-    python3 add++.py [-r | --repl]
+    $ python3 add++.py [-r | --repl]
     
 or simply
 
-    python3 add++.py
+    $ python3 add++.py
     
 When the REPL is started, a prompt for code is displayed, and the code should be input line-by-line, ending with a blank line when no more code is required. After all code is entered, an input prompt is shown and each input should be entered on each line, again ending input with a blank line.
 
