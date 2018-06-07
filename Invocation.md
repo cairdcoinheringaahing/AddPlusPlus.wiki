@@ -1,4 +1,4 @@
-feAdd++ can be run in one of three different ways:
+Add++ can be run in one of three different ways:
 
 - Via the command line
 - [Try it Online!](https://tio.run#addpp)
