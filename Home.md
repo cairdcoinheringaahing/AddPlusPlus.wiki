@@ -2,6 +2,14 @@
 
 Add++ is a programming language designed to represent a fashion of line-by-line, procedural programming.
 
+- [Invocation](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Invocation)
+  - [Command line](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Invocation#command-line)
+    - [Required flags](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Invocation#required-flags)
+    - [Optional flags](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Invocation#optional-flags)
+    - [Metaflags](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Invocation#metaflags)
+  - [Try It Online!](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Invocation#try-it-online)
+  - [REPL environment](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Invocation#repl-environment)
+
 - [Vanilla Mode](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Vanilla-Mode)
   - [Assignment](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Vanilla-Mode#assignment)
   - [Additionals](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Vanilla-Mode#additionals)
