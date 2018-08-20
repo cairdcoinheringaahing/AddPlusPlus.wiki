@@ -8,12 +8,12 @@ Add++ can be run in one of three different ways:
 
 The recommended, basic invocation for a file containing an Add++ script is
 
-    $ python3 add++.py -f <code> <input> <input>
+    $ python3 add++.py -f <file> <input> <input>
     
 If any of the [Unicode quick characters](https://github.com/cairdcoinheringaahing/AddPlusPlus/blob/master/add%2B%2B.py#L169) are used, you should add the `-u` flag before the `<file>`. If you wish to verify that every feature currently works, you can amend the invocation to
 
     $ python3 testsuite.py
-    $ python3 add++.py -f <code> <input>
+    $ python3 add++.py -f <file> <input>
 
 Assuming no output is produced from the first call, the program is good to run. If output is produced, please feel free to [open an issue](https://github.com/cairdcoinheringaahing/AddPlusPlus/issues/new)
 
