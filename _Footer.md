@@ -1,0 +1,1 @@
+Copyright © 2020 [cairdcoinheringaahing](https://github.com/cairdcoinheringaahing). Written by [cairdcoinheringaahing](https://github.com/cairdcoinheringaahing), [Razetime](https://github.com/razetime) and [Lyxal](https://github.com/Lyxal).
