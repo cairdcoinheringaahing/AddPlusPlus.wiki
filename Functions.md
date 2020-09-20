@@ -2,3 +2,67 @@
 Functions are arguably the most important part of Add++. Here is a near complete explanation by the developer in chat logs: [How tf do functions work?](https://chat.stackexchange.com/transcript/message/55587038#55587038). This Wiki article attempts to be a full and concise explanation of the many features of functions in Add++.
 
 Functions are generally preferred when trying to execute specific tasks with Add++. They have flexible methods of input and output, and have a lot of handy modifiers to simplify trivial tasks.
+
+There are two main types:
+- Named
+- Anonymous
+
+They work similarly, but their syntax has a couple of crucial differences.
+
+# Specialty
+The most important thing about functions is the way they handle data. They exclusively use the stack for any operation as opposed to the vanilla code, which uses variables. 
+
+All literals push themselves to the stack, i.e. Strings(anything surrounded by `"` only)  and Integers.
+
+All commands are postfix i.e. of the form → `<arguments><operator>`
+
+# Named Functions
+## Syntax
+All named functions have to be made in the following pattern:
+```
+D, <name> , <flags> , <code>
+```
+Where: 
+- **Name** is the function name, consisting of any ASCII characters except `,` and `>`.
+- **Flags** are specific directives to Add++ which help shorten the code in the function, and make things easier to implement.
+- **Code** is the function code.
+
+Named functions require you to specify the number of arguments passed to them, which can range from 0 to any number you like.
+
+To define a constant number of arguments, the `@` label is used. The number of `@`s defines the number of arguments.
+```
+D,name,@@@, <code>
+```
+The above example defines a function `name` with 3 arguments.
+
+## Operators
+Most operators in a function operate on the stack and return the value of the result of their operation. As said earlier, they work based on postfix.
+
+Certain special functions like `#` get applied to the whole stack that the function works on. A list of them will be added soon.
+
+For reference, they are in [the interpreter,](https://github.com/cairdcoinheringaahing/AddPlusPlus/blob/master/add%2B%2B.py#L1043) and match the pattern `self.xxx`.
+
+## Usage
+To call a function in a full program, you use the `$` and `>` operators, like so:
+```
+$add>arg1>arg2>...
+```
+which calls the `add` function.
+
+Inside of a function, curly brackets are used, like so:
+```
+{add}
+```
+Inside of a function, there is no requirement to state the arguments, as they are taken directly from the stack, as needed.
+
+For example,
+```
+D,f,,{f}
+```
+would recursively call the function `f` forever.
+<!--
+## Flags
+You have already seen the usage of the `@` flag, which is a very necessary one. Add++ has some important flags
+
+-->
+
