@@ -77,7 +77,7 @@ which help your functions become shorter and more flexible. Here is a list:
 You may use as many flags as you like in your function. Non-flag characters may also be included, but the interpreter will simply ignore them.
 
 ## Special Flags
-These are highly specific flags that the developer doesn't know why they implemented.
+These are highly specific flags that the developer doesn't know why they implemented them.
 
 However, they force special functionality in functions which may come in useful for some situation.
 
