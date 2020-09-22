@@ -1,5 +1,5 @@
 # Functions
-Functions are arguably the most important part of Add++. Here is a near complete explanation by the developer in chat logs: [How tf do functions work?](https://chat.stackexchange.com/transcript/message/55587038#55587038). This Wiki article attempts to be a full and concise explanation of the many features of functions in Add++.
+Functions are arguably the most important part of Add++, since a large portion of it is based on functional programming. Here is a near complete explanation by the developer in chat logs: [How tf do functions work?](https://chat.stackexchange.com/transcript/message/55587038#55587038). This Wiki article attempts to be a full and concise explanation of the many features of functions in Add++.
 
 Functions are generally preferred when trying to execute specific tasks with Add++. They have flexible methods of input and output, and have a lot of handy modifiers to simplify trivial tasks.
 
@@ -60,9 +60,34 @@ For example,
 D,f,,{f}
 ```
 would recursively call the function `f` forever.
-<!--
+
 ## Flags
-You have already seen the usage of the `@` flag, which is a very necessary one. Add++ has some important flags
+You have already seen the usage of the `@` flag, which is a general requirement for parameterized functions. Add++ has more important flags
+which help your functions become shorter and more flexible. Here is a list:
 
--->
+| Flag | Description                                           |
+|------|-------------------------------------------------------|
+| !    | Wraps function arguments in a list.                   |
+| ~    | Move all arguments to the stack, flattening all lists |
+| #    | Reverse the argument order                            |
+| *    | Return the entire stack instead of the top element.   |
+| ^    | Stringify the stack and return it joined together     |
+| :    | Output return value                                   |
 
+You may use as many flags as you like in your function. Non-flag characters may also be included, but the interpreter will simply ignore them.
+
+## Special Flags
+These are highly specific flags that the developer doesn't know why they implemented.
+
+However, they force special functionality in functions which may come in useful for some situation.
+
+All of these take a single argument on the right.
+
+| Flag    | Description                                                             |
+|---------|-------------------------------------------------------------------------|
+| #<var>  | pushes <var> as an argument.                                            |
+| @<var>  | Creates <var> with value of the argument passed to it                   |
+| #@<var> | Copies <var> from the main program to the function under the same name. |
+
+# Anonymous Functions(Lambdas)
+A simpler method of defining functions in Add++ is via lambdas.
