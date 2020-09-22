@@ -67,12 +67,12 @@ which help your functions become shorter and more flexible. Here is a list:
 
 | Flag | Description                                           |
 |------|-------------------------------------------------------|
-| !    | Wraps function arguments in a list.                   |
-| ~    | Move all arguments to the stack, flattening all lists |
-| #    | Reverse the argument order                            |
-| *    | Return the entire stack instead of the top element.   |
-| ^    | Stringify the stack and return it joined together     |
-| :    | Output return value                                   |
+| `!`  | Wraps function arguments in a list.                   |
+| `~`  | Move all arguments to the stack, flattening all lists |
+| `#`  | Reverse the argument order                            |
+| `*`  | Return the entire stack instead of the top element.   |
+| `^`  | Stringify the stack and return it joined together     |
+| `:`  | Output return value                                   |
 
 You may use as many flags as you like in your function. Non-flag characters may also be included, but the interpreter will simply ignore them.
 
@@ -85,9 +85,9 @@ All of these take a single argument on the right.
 
 | Flag    | Description                                                             |
 |---------|-------------------------------------------------------------------------|
-| #`<var>`  | pushes `<var>` as an argument.                                            |
-| @`<var>`  | Creates `<var>` with value of the argument passed to it                   |
-| #@`<var>` | Copies `<var>` from the main program to the function under the same name. |
+| `#<var>`  | pushes `<var>` as an argument.                                            |
+| `@<var>`  | Creates `<var>` with value of the argument passed to it                   |
+| `#@<var>` | Copies `<var>` from the main program to the function under the same name. |
 
 # Anonymous Functions(Lambdas)
 A simpler method of defining functions in Add++ is via lambdas.
