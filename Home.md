@@ -15,3 +15,9 @@ Add++ is a programming language designed to represent a fashion of line-by-line,
   - [Additionals](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Vanilla-Mode#additionals)
   - [Commands](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Vanilla-Mode#commands)
   - [Constructs](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Vanilla-Mode#constructs)
+
+- [Functional Mode](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Functions)
+  - [Named Functions](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Functions#named-functions)
+  - [Usage](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Functions#usage)
+  - [Flags](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Functions#flags)
+  - [Lambdas](https://github.com/cairdcoinheringaahing/AddPlusPlus/wiki/Functions#anonymous-functionslambdas)
