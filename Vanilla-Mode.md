@@ -108,12 +108,13 @@ As with the extension commands, each command has an arity, which determines how 
 
 ## Constructs
 
-There are 4 different looping constructs:
+There are 5 different looping constructs:
 
 - For
 - Each
 - While
 - If
+- Do-while
 
 Each looping construct has the same syntax:
 
@@ -142,3 +143,4 @@ Each loop uses a different character as `<loop>` in the construct:
 - Each: `E`
 - While: `W`
 - If: `I`
+- DoWhile: `D`
