@@ -99,7 +99,7 @@ Due to this specification, Lambdas use all flags other than `@` and `?`.
 ## Syntax
 Lambdas are written this way:
 ```
-L,<flags>,<code> 
+L<flags>,<code> 
 ```
 ## Usage
 Lambdas cannot be assigned to variables. Instead, they are numbered from 1 to n, in the order of their creation.
@@ -113,3 +113,5 @@ And in a function:
 {$lambda 1}
 ```
 This calls lambda #1 with the whole stack passed as arguments. The function will take as many elements from the stack as needed.
+
+Furthermore, you can use the `]` command while in a function. This takes an integer `n` from the stack and runs `lambda n` with the rest of the stack as arguments.
