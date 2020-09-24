@@ -1,5 +1,5 @@
 # Functions
-Functions are arguably the most important part of Add++, since a large portion of it is based on functional programming. Here is a near complete explanation by the developer in chat logs: [How tf do functions work?](https://chat.stackexchange.com/transcript/message/55587038#55587038). This Wiki article attempts to be a full and concise explanation of the many features of functions in Add++.
+Functions are arguably the most important part of Add++, since a large portion of it is based on functional programming. Here is a near complete explanation by the developer in chat logs: [How tf do functions work?](https://chat.stackexchange.com/transcript/message/55587038#55587038). This Wiki article attempts to be a full and concise explanation of the features that were touched upon in it.
 
 Functions are generally preferred when trying to execute specific tasks with Add++. They have flexible methods of input and output, and have a lot of handy modifiers to simplify trivial tasks.
 
@@ -90,4 +90,26 @@ All of these take a single argument on the right.
 | `#@<var>` | Copies `<var>` from the main program to the function under the same name. |
 
 # Anonymous Functions(Lambdas)
-A simpler method of defining functions in Add++ is via lambdas.
+A simpler method of defining functions in Add++ is via lambdas. They are much shorter and optimized for general purpose tasks.
+
+Lambdas are variadic, so they can take any number of arguments or no arguments.
+
+Due to this specification, Lambdas use all flags other than `@` and `?`.
+
+## Syntax
+Lambdas are written this way:
+```
+L,<flags>,<code> 
+```
+## Usage
+Lambdas cannot be assigned to variables. Instead, they are numbered from 1 to n, in the order of their creation.
+
+Hence, in normal code, you can call a lambda using it's number like this:
+```
+$lambda 1>arg1>arg2>...argn
+```
+And in a function:
+```
+{$lambda 1}
+```
+This calls lambda #1 with the whole stack passed as arguments. The function will take as many elements from the stack as needed.
